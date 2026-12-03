@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إيمان محمد | كتابة محتوى · Eman Muhammad | Content Writing</title>
+<meta name="description" content="Arabic and English content writing, product descriptions, social copy and writing-first translation for small businesses and online shops.">
+<style>
+:root{--ink:#111b2d;--ink-soft:#26334c;--ivory:#f7f3eb;--paper:#fbf9f5;--cobalt:#2e52ff;--cobalt-dark:#1e39ca;--copper:#b97953;--muted:#5b6579;--line:rgba(17,27,45,.14);--line-l:rgba(247,243,235,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+html[lang=en] body{font-family:"Inter","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.65}
+html[lang=en] .ar,html[lang=ar] .en{display:none!important}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.mark i{width:28px;height:28px;border-radius:8px;background:var(--ink);display:grid;place-items:center;color:var(--copper);font-style:normal;font-size:1.3rem;line-height:1;padding-top:6px}
+nav{display:flex;gap:22px;font-size:.95rem}
+nav a{text-decoration:none;color:var(--ink-soft)}nav a:hover{color:var(--cobalt)}
+.lang{border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;padding:5px 14px;border-radius:999px;cursor:pointer}
+.lang:hover{background:var(--ink);color:var(--ivory)}
+/* hero */
+.hero{background:var(--ink);color:var(--ivory);position:relative;overflow:hidden}
+.hero .wrap{padding-top:84px;padding-bottom:92px;position:relative}
+.eyebrow{display:inline-block;color:var(--copper);font-weight:600;font-size:.9rem;letter-spacing:.04em;margin-bottom:18px}
+h1{margin:0 0 22px;font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.15;font-weight:800;max-width:14em}
+html[lang=en] h1{letter-spacing:-.025em;line-height:1.08}
+h1 em{font-style:normal;color:#8fa4ff}
+.lead{font-size:clamp(1.05rem,2vw,1.28rem);max-width:36em;color:rgba(247,243,235,.86);margin:0 0 34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;font-weight:700;text-decoration:none;font-size:1rem;border:1.5px solid transparent}
+.btn.p{background:var(--cobalt);color:#fff}.btn.p:hover{background:var(--cobalt-dark)}
+.btn.s{border-color:var(--line-l);color:var(--ivory)}.btn.s:hover{border-color:var(--ivory)}
+.quote{position:absolute;inset-inline-end:-10px;top:30px;width:min(360px,46vw);opacity:.9;pointer-events:none}
+.langs{display:flex;gap:10px;margin-top:40px;flex-wrap:wrap}
+.chip{border:1px solid var(--line-l);padding:5px 14px;border-radius:999px;font-size:.88rem;color:rgba(247,243,235,.85)}
+/* sections */
+section{padding:84px 0}
+section.alt{background:var(--ivory)}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.25;margin:0 0 14px;font-weight:800}
+.sub{color:var(--muted);max-width:40em;margin:0 0 44px;font-size:1.05rem}
+.kick{color:var(--copper);font-weight:700;font-size:.88rem;letter-spacing:.05em;margin-bottom:10px;display:block}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;position:relative}
+.card .n{font-weight:800;color:var(--copper);font-size:.95rem;margin-bottom:14px;display:block}
+.card h3{margin:0 0 10px;font-size:1.3rem;line-height:1.35}
+.card p{margin:0;color:var(--ink-soft)}
+.card ul{margin:14px 0 0;padding-inline-start:20px;color:var(--muted);font-size:.96rem}
+/* samples */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{font:inherit;font-weight:600;font-size:.95rem;padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.ex{display:none}.ex.on{display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{border-radius:16px;padding:28px;border:1px solid var(--line);background:#fff}
+.box.after{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.box h4{margin:0 0 12px;font-size:.82rem;letter-spacing:.07em;font-weight:700;color:var(--muted);text-transform:uppercase}
+.box.after h4{color:var(--copper)}
+.box p{margin:0 0 8px;font-size:1.05rem}
+.gloss{font-size:.88rem!important;opacity:.78;margin-top:12px!important;border-top:1px solid var(--line-l);padding-top:10px}
+.box:not(.after) .gloss{border-color:var(--line)}
+.note{margin-top:20px;font-size:.9rem;color:var(--muted);border-inline-start:3px solid var(--copper);padding:4px 14px}
+.tag{display:inline-block;background:#f0e3d9;color:#7a4a2c;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{border-top:2px solid var(--ink);padding-top:16px}
+.step b{display:block;font-size:1.1rem;margin-bottom:6px}
+.step span{color:var(--muted);font-size:.96rem}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;color:var(--cobalt);font-weight:800;margin-bottom:6px}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--cobalt);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:12px 0 0;color:var(--ink-soft);max-width:44em}
+/* contact */
+.contact .btn{white-space:nowrap}.contact{background:var(--ink);color:var(--ivory);border-radius:22px;padding:48px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.contact h2{margin-bottom:10px}
+.contact p{margin:0;color:rgba(247,243,235,.84)}
+.slot{border:1.5px dashed var(--line-l);border-radius:14px;padding:22px;font-size:.95rem;color:rgba(247,243,235,.8)}
+footer.f{padding:34px 0 46px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+.draft{background:#f0e3d9;color:#5e3a22;font-size:.82rem;text-align:center;padding:6px 12px}
+@media(max-width:820px){
+ nav{display:none}
+ .grid,.pair,.contact{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .hero .wrap{padding-top:56px;padding-bottom:64px}
+ section{padding:60px 0}
+ .quote{opacity:.18;width:200px}
+ .contact{padding:30px}
+}
+@media(max-width:480px){.steps{grid-template-columns:1fr}body{font-size:16px}.card,.box{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="mark" href="#top"><i aria-hidden="true">&rdquo;</i><span class="ar">إيمان محمد</span><span class="en">Eman Muhammad</span></a>
+ <nav>
+  <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+  <a href="#examples"><span class="ar">أمثلة</span><span class="en">Examples</span></a>
+  <a href="#process"><span class="ar">طريقة الشغل</span><span class="en">How it works</span></a>
+  <a href="#faq"><span class="ar">أسئلة</span><span class="en">FAQ</span></a>
+  <a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+ </nav>
+ <button class="lang" id="lang" type="button" aria-label="Switch language"><span class="ar">English</span><span class="en">العربية</span></button>
+</div></header>
+
+<main id="top">
+<div class="hero"><svg class="quote" viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M20 120c0-40 20-70 60-80l6 16c-22 8-32 22-32 40h28v64H20v-40Z" fill="#2e52ff" opacity=".55"/><path d="M110 120c0-40 20-70 60-80l6 16c-22 8-32 22-32 40h28v64h-62v-40Z" fill="#b97953" opacity=".6"/></svg>
+<div class="wrap">
+ <span class="eyebrow"><span class="ar">إيمان محمد | كتابة محتوى بالعربي والإنجليزي</span><span class="en">Eman Muhammad | Content writing in Arabic and English</span></span>
+ <h1><span class="ar">كلام واضح يخلّي مشروعك <em>يتفهم</em> من أول سطر.</span><span class="en">Clear words that make your business <em>easy to understand</em>.</span></h1>
+ <p class="lead"><span class="ar">بكتب للمشروعات الصغيرة والمتاجر الأونلاين: وصف منتجات، بوستات سوشيال، ونصوص مواقع، بالعربي والإنجليزي، وبترجمة بتتكتب من جديد مش حرف بحرف.</span><span class="en">I write for small businesses and online shops: product descriptions, social posts and website copy, in Arabic and English, plus translation that is rewritten for the reader, not converted word by word.</span></p>
+ <div class="btns"><a class="btn p" href="#contact"><span class="ar">ابدأ مشروعك</span><span class="en">Start a project</span></a><a class="btn s" href="#examples"><span class="ar">شوف أمثلة قبل/بعد</span><span class="en">See before / after examples</span></a></div>
+ <div class="langs"><span class="chip">العربية · مصرية وفصحى مبسّطة</span><span class="chip">English</span><span class="chip">AR ⇄ EN</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+ <span class="kick"><span class="ar">الخدمات</span><span class="en">SERVICES</span></span>
+ <h2><span class="ar">أربع خدمات، كلها كتابة.</span><span class="en">Four services, all writing.</span></h2>
+ <p class="sub"><span class="ar">الشغل نصوص بس. مش تصميم ولا إدارة حسابات ولا وعود بمبيعات أو ترتيب في جوجل.</span><span class="en">The work is text only. It is not design, account management, or a promise of sales or search rankings.</span></p>
+ <div class="grid">
+  <div class="card"><span class="n">01</span><h3><span class="ar">كتابة محتوى بالعربي والإنجليزي</span><span class="en">Arabic and English content writing</span></h3><p><span class="ar">مقالات قصيرة، نصوص صفحات الموقع، "من نحن"، ونشرات بسيطة، بصوت يشبه مشروعك.</span><span class="en">Short articles, website pages, About text and simple newsletters, in a voice that fits your business.</span></p></div>
+  <div class="card"><span class="n">02</span><h3><span class="ar">وصف منتجات للمتاجر الأونلاين</span><span class="en">Product descriptions for online shops</span></h3><p><span class="ar">وصف بيقول المنتج بيعمل إيه ومناسب لمين، مبني على مواصفاتك الحقيقية من غير مبالغة.</span><span class="en">Descriptions that say what the product does and who it suits, built on your real specifications, without exaggeration.</span></p></div>
+  <div class="card"><span class="n">03</span><h3><span class="ar">كتابة بوستات السوشيال</span><span class="en">Copywriting for social posts</span></h3><p><span class="ar">كابشنز وبوستات قصيرة بنبرة تناسب جمهورك والمنصة، مع جملة واضحة تقول للناس يعملوا إيه بعد كده.</span><span class="en">Captions and short posts in a tone that fits your audience and platform, with a clear next step for the reader.</span></p></div>
+  <div class="card"><span class="n">04</span><h3><span class="ar">ترجمة عربي ⇄ إنجليزي بأسلوب كتابة</span><span class="en">Arabic ⇄ English translation, written not literal</span></h3><p><span class="ar">بنقل المعنى والنبرة، مش الكلمات بس. النص بيطلع طبيعي كأنه اتكتب باللغة دي من الأول.</span><span class="en">I carry over meaning and tone, not just words, so the text reads as if it was written in that language from the start.</span></p></div>
+ </div>
+</div></section>
+
+<section id="examples" class="alt"><div class="wrap">
+ <span class="kick"><span class="ar">أمثلة</span><span class="en">EXAMPLES</span></span>
+ <h2><span class="ar">قبل وبعد.</span><span class="en">Before and after.</span></h2>
+ <p class="sub"><span class="ar">دي أمثلة توضيحية اتكتبت خصيصًا للصفحة دي. مش شغل عملاء، والمنتجات والمشروعات فيها مختلقة.</span><span class="en">These examples were written for this page to show the approach. They are not client work, and the products and businesses in them are made up.</span></p>
+ <div class="tabs" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-t="1"><span class="ar">وصف منتج</span><span class="en">Product description</span></button>
+  <button class="tab" role="tab" aria-selected="false" data-t="2"><span class="ar">بوست سوشيال</span><span class="en">Social post</span></button>
+  <button class="tab" role="tab" aria-selected="false" data-t="3"><span class="ar">ترجمة بأسلوب كتابة</span><span class="en">Written translation</span></button>
+ </div>
+
+ <div class="ex on" id="ex1">
+  <span class="tag"><span class="ar">مثال توضيحي، مش شغل عميل</span><span class="en">Illustrative example, not client work</span></span>
+  <div class="pair">
+   <div class="box"><h4><span class="ar">قبل</span><span class="en">Before</span></h4>
+    <p class="ar">زجاجة مياه ستانلس ٧٥٠ مل. تحافظ على برودة المشروبات. جودة عالية. اشتري الآن.</p>
+    <p class="en">Stainless steel water bottle. 750 ml. Keeps drinks cold. High quality. Buy now.</p></div>
+   <div class="box after"><h4><span class="ar">بعد</span><span class="en">After</span></h4>
+    <p class="ar">مياهك باردة في الجيم، وباردة كمان وإنت راجع البيت. زجاجة ستانلس ٧٥٠ مل بغطاء محكم، تدخل في حامل الكوب بسهولة، وتتغسل من جوه من غير تعب.</p>
+    <p class="en">Cold at the gym, still cold on the way home. A 750 ml stainless steel bottle with a sealed lid that fits most cup holders and is easy to clean inside.</p></div>
+  </div>
+  <p class="note"><span class="ar">الوصف بيعتمد على مواصفات المنتج اللي العميل يبعتها. مبضيفش مزايا مش موجودة.</span><span class="en">A real description is built on the specifications you send. I do not add features that are not there.</span></p>
+ </div>
+
+ <div class="ex" id="ex2">
+  <span class="tag"><span class="ar">مثال توضيحي، مش شغل عميل</span><span class="en">Illustrative example, not client work</span></span>
+  <div class="pair">
+   <div class="box"><h4><span class="ar">قبل</span><span class="en">Before</span></h4>
+    <p class="ar">نقدم لكم أفضل خدمات القهوة المختصة بأسعار مناسبة. تفضلوا بزيارتنا.</p>
+    <p class="en">We offer the best specialty coffee services at suitable prices. Please visit us.</p></div>
+   <div class="box after"><h4><span class="ar">بعد</span><span class="en">After</span></h4>
+    <p class="ar">الصبح من غير قهوة؟ مفيش. عدّي علينا الأول، وكوبك هيبقى جاهز قبل ما تخلّص رسالتك. ☕</p>
+    <p class="en">Morning without coffee? Not an option. Stop by first, and your cup is ready before you finish your message. ☕</p></div>
+  </div>
+  <p class="note"><span class="ar">النبرة بتتظبط حسب نشاطك وجمهورك: رسمية، ودودة، أو مرحة.</span><span class="en">The tone is set to your business and audience: formal, friendly or playful.</span></p>
+ </div>
+
+ <div class="ex" id="ex3">
+  <span class="tag"><span class="ar">مثال توضيحي، مش شغل عميل</span><span class="en">Illustrative example, not client work</span></span>
+  <div class="pair">
+   <div class="box"><h4><span class="ar">ترجمة حرفية</span><span class="en">Literal translation</span></h4>
+    <p class="ar">لا تفوّت على نفسك عرضنا ذا الوقت المحدود!</p>
+    <p class="en">Source: "Don't miss out on our limited-time offer!"</p></div>
+   <div class="box after"><h4><span class="ar">مكتوبة للقارئ</span><span class="en">Written for the reader</span></h4>
+    <p class="ar">العرض ده لفترة بسيطة بس. الحق قبل ما يخلص.</p>
+    <p class="en">Natural Arabic for a shop's social page. In English: "This offer is only on for a short while. Grab it before it ends."</p></div>
+  </div>
+  <p class="note"><span class="ar">اللهجة بتتحدد مع العميل: مصرية للسوشيال، أو فصحى مبسّطة للمواقع والمستندات.</span><span class="en">Dialect is agreed with you: Egyptian Arabic for social media, or clear Modern Standard Arabic for websites and formal text.</span></p>
+ </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <span class="kick"><span class="ar">طريقة الشغل</span><span class="en">HOW IT WORKS</span></span>
+ <h2><span class="ar">بسيطة وواضحة.</span><span class="en">Simple and clear.</span></h2>
+ <p class="sub"><span class="ar">كل حاجة بتتفق عليها كتابةً قبل ما الشغل يبدأ.</span><span class="en">Everything is agreed in writing before work starts.</span></p>
+ <div class="steps">
+  <div class="step"><b><span class="ar">تبعت تفاصيل المشروع</span><span class="en">Send your brief</span></b><span><span class="ar">المنتج أو النشاط، الجمهور، واللغة المطلوبة.</span><span class="en">Your product or business, audience and language.</span></span></div>
+  <div class="step"><b><span class="ar">نتفق على الاحتياج</span><span class="en">Agree the scope</span></b><span><span class="ar">حجم الشغل والمواعيد والسعر قبل البدء.</span><span class="en">Size, schedule and price before starting.</span></span></div>
+  <div class="step"><b><span class="ar">تراجع المسودة</span><span class="en">Review a draft</span></b><span><span class="ar">تقولي رأيك وأعدّل في حدود الاتفاق.</span><span class="en">You give feedback, I revise within what we agreed.</span></span></div>
+  <div class="step"><b><span class="ar">تستلم النص النهائي</span><span class="en">Receive final text</span></b><span><span class="ar">جاهز تنشره بنفسك.</span><span class="en">Ready for you to publish.</span></span></div>
+ </div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+ <span class="kick"><span class="ar">أسئلة</span><span class="en">FAQ</span></span>
+ <h2><span class="ar">أسئلة شائعة.</span><span class="en">Common questions.</span></h2>
+ <p class="sub"></p>
+ <details><summary><span class="ar">بتضمن مبيعات أو ترتيب في جوجل؟</span><span class="en">Do you guarantee sales or search rankings?</span></summary><p><span class="ar">لأ. بكتب نص واضح ومقنع، لكن النتيجة بتعتمد على المنتج والسعر والإعلانات وحاجات كتير برا الكتابة.</span><span class="en">No. I write clear, persuasive text, but results depend on the product, price, advertising and much more than the writing.</span></p></details>
+ <details><summary><span class="ar">التصميم والنشر داخلين؟</span><span class="en">Are design and publishing included?</span></summary><p><span class="ar">لأ. الخدمة نصوص فقط. تقدر تنشرها بنفسك أو مع المصمم بتاعك.</span><span class="en">No. The service is text only. You publish it yourself or with your designer.</span></p></details>
+ <details><summary><span class="ar">أبعتلك إيه عشان تبدأ؟</span><span class="en">What do I need to send?</span></summary><p><span class="ar">وصف بسيط للمشروع، مواصفات المنتجات الحقيقية، ومثال لنبرة تعجبك لو عندك.</span><span class="en">A short description of your business, real product specifications, and an example of a tone you like if you have one.</span></p></details>
+ <details><summary><span class="ar">الأسعار والمواعيد عاملة إزاي؟</span><span class="en">How do pricing and timing work?</span></summary><p><span class="ar">بتتحدد حسب حجم الشغل، وبتتفق عليها كتابةً قبل البداية.</span><span class="en">They depend on the size of the job and are agreed in writing before work begins.</span></p></details>
+ <details><summary><span class="ar">بتستخدم أدوات ذكاء اصطناعي؟</span><span class="en">Do you use AI tools?</span></summary><p><span class="ar">ممكن أستخدم أدوات رقمية في المسودات، وبراجع كل نص بنفسي قبل التسليم. وتقدر تسأل عن أي تفاصيل قبل ما نبدأ.</span><span class="en">I may use digital tools when drafting, and I review every text myself before delivery. Ask about any detail before we start.</span></p></details>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+ <div><h2><span class="ar">عندك مشروع؟ احكيلي عنه.</span><span class="en">Have a project? Tell me about it.</span></h2><p><span class="ar">ابعتلي رسالة على LinkedIn بنبذة بسيطة وهرد عليك بالتفاصيل والخطوة الجاية.</span><span class="en">Send me a short note on LinkedIn and I will reply with details and next steps.</span></p></div>
+ <div><a class="btn p" href="https://www.linkedin.com/in/eman-muhammad-893b16246" target="_blank" rel="noopener"><span class="ar">كلّمني على LinkedIn</span><span class="en">Message me on LinkedIn</span></a></div>
+</div></div></section>
+</main>
+<footer class="f"><div class="wrap"><span class="ar">إيمان محمد، كتابة محتوى بالعربي والإنجليزي للمشروعات الصغيرة والمتاجر الأونلاين. الأمثلة في الصفحة توضيحية وليست شغل عملاء.</span><span class="en">Eman Muhammad, Arabic and English content writing for small businesses and online shops. Examples on this page are illustrative, not client work.</span></div></footer>
+<script>
+(function(){var h=document.documentElement;
+function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}}
+var q=(location.search.match(/lang=(ar|en)/)||[])[1];var s;try{s=localStorage.getItem('lang')}catch(e){}
+set(q||s||'ar');
+document.getElementById('lang').onclick=function(){set(h.lang==='ar'?'en':'ar')};
+document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){
+ document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===b)});
+ document.querySelectorAll('.ex').forEach(function(e){e.classList.remove('on')});
+ document.getElementById('ex'+b.dataset.t).classList.add('on')}});
+if(/[?&]all=1/.test(location.search))document.querySelectorAll('.ex').forEach(function(e){e.classList.add('on')});
+})();
+</script>
+</body></html>
